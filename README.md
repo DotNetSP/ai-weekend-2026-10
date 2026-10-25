@@ -1,7 +1,7 @@
-# AI Weekend 2026: Inteligência Artificial, Agents, Nuvem, Desenvolvimento...
-Fotos e informações gerais sobre o evento **AI Weekend**, realizado na cidade de São Paulo-SP.
+# AI Weekend 2026: Inteligência Artificial, Agents, Nuvem, Desenvolvimento... - 2a edição
+Fotos e informações gerais sobre a 2a edição em 2026 do evento **AI Weekend**, realizado na cidade de São Paulo-SP.
 
-Data: **31/01/2026 (sábado)**
+Data: **24/10/2026 (sábado)**
 
 Organizadores:
 - **Renato Groffe (Microsoft MVP, Docker Captain, Grafana Champion, APIsec U Ambassador, MTAC)**
