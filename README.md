@@ -12,3 +12,54 @@ Organizadores:
 Número de participantes: **29 pessoas**
 
 ---
+
+Apresentações/talks que aconteceram durante o evento:
+
+_# Microsoft Fabric Apps: Aplicativos de dados Code-First com Rayfin_
+
+Palestrante: **Alison Pezzott (Microsoft MVP)**
+
+Tecnologias e tópicos abordados: **Microsoft Fabric, SQL Serer, Azure SQL, Databricks, Microsoft Azure, Machine Learning, Power BI, Data Analytics, Inteligência Artificial...**
+
+_# Produtividade com Open Source ao implementar e gerenciar Bancos de Dados!_
+
+Palestrante: **Renato Groffe (Microsoft MVP, Docker Captain, Grafana Champion, APIsec U Ambassador MTAC)**
+
+Tecnologias e tópicos abordados: **.NET, C#, ASP.NET Core, Node.js, OpenTelemetry, Grafana, Tempo, Prometheus, Loki, Alloy, Docker, Docker Compose, Linux, k6, Testcontainers, MCP, GitHub Copilot, PostgreSQL, MySQL, MongoDB, Azure Functions, Azure DevOps, Azure Pipelines, Inteligência Artificial, LLMs, Logs, Métricas, Traces, Containers, Testes de Carga, Microservices, Aplicações Distribuídas, DevOps...**
+
+_# Inteligência Artificial: entendendo o que é Loop Engineering!_
+
+Palestrante: **Carlos Machel (Microsoft MVP)**
+
+Tecnologias e tópicos abordados: **Inteligência Artificial, MCP, LLMs, Agents, Prompt Engineering, Microsoft Foundry, .NET, C#, ASP.NET Core, Microsoft Agent Framework...**
+
+_# Do OpenAPI ao Agente: built-in MCP no Azure App Service!_
+
+Palestrante: **Milton Camara Gomes (Microsoft MVP, MTAC)**
+
+Tecnologias e tópicos abordados: **Azure App Service, MCP, Inteligência Artificial, LLMs, GitHub Copilot, Microsoft Foundry, .NET, C#, Microsoft Azure...**
+
+_# Painel: Como a IA está impactando o desenvolvimento de software e a análise de dados?_
+
+Participantes:
+- **Renato Groffe (Microsoft MVP, Docker Captain, Grafana Champion, APIsec U Ambassador, MTAC)**
+- **Milton Camara Gomes (Microsoft MVP, MTAC)**
+- **Carlos Machel (Microsoft MVP)**
+- **Juliana Maria Lopes (Microsoft MVP)**
+- **Alison Pezzott (Microsoft MVP)**
+
+Tecnologias e tópicos abordados: **Inteligência Artificial, MCP, LLMs, Agents, Prompt Engineering, Microsoft Foundry, .NET, C#, ASP.NET Core, Microsoft Agent Framework, GitHub Copilot, Claude, Docker, Containers, Analytics, Microsoft Fabric, Databricks, Apache Spark, Power BI, DAX, SQL Server, Azure SQL, PostgreSQL...**
+
+---
+
+Acesse este [**link**](/img/) para visualizar todas as fotos das apresentações.
+
+Este evento foi uma parceria entre as comunidades [**.NET SP**](https://www.meetup.com/dotnet-Sao-Paulo/), [**Azure na Prática**](https://www.youtube.com/azurenapratica) e a [**Escola Senai Suíço-Brasileira Paulo Ernesto Tolle**](https://suicobrasileira.sp.senai.br/).
+
+Formulário utilizado para inscrições: [**Sympla**](https://www.sympla.com.br/evento/data-ai-weekend-bancos-de-dados-int-artificial-nuvem-gratuito-e-presencial-sao-paulo-sp/3500437)
+
+Local: **Escola SENAI Suíço-Brasileira Paulo Ernesto Tolle - Rua Bento Branco de Andrade Filho, 379 - Santo Amaro - São Paulo/SP - CEP 04757-000**
+
+---
+
+![Banner do evento](img/ai-wknd-2026-sp-2ed.png)
