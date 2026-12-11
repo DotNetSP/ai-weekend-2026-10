@@ -56,7 +56,7 @@ Acesse este [**link**](/img/) para visualizar todas as fotos das apresentações
 
 Este evento foi uma parceria entre as comunidades [**.NET SP**](https://www.meetup.com/dotnet-Sao-Paulo/), [**Azure na Prática**](https://www.youtube.com/azurenapratica) e a [**Escola Senai Suíço-Brasileira Paulo Ernesto Tolle**](https://suicobrasileira.sp.senai.br/).
 
-Formulário utilizado para inscrições: [**Sympla**](https://www.sympla.com.br/evento/data-ai-weekend-bancos-de-dados-int-artificial-nuvem-gratuito-e-presencial-sao-paulo-sp/3500437)
+Formulário utilizado para inscrições: [**Sympla**](https://www.sympla.com.br/evento/ai-weekend-intel-artificial-agents-nuvem-dev-2a-ed-gratuito-e-presencial-sao-paulo-sp/3621134)
 
 Local: **Escola SENAI Suíço-Brasileira Paulo Ernesto Tolle - Rua Bento Branco de Andrade Filho, 379 - Santo Amaro - São Paulo/SP - CEP 04757-000**
 
