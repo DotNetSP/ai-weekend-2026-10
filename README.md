@@ -39,16 +39,25 @@ Palestrante: **Milton Camara Gomes (Microsoft MVP, MTAC)**
 
 Tecnologias e tópicos abordados: **Azure App Service, MCP, Inteligência Artificial, LLMs, GitHub Copilot, Microsoft Foundry, .NET, C#, Microsoft Azure...**
 
-_# Painel: Como a IA está impactando o desenvolvimento de software e a análise de dados?_
+_# Painel: A IA escreve o código. Mas quem garante a qualidade e a segurança do software?_
 
 Participantes:
 - **Renato Groffe (Microsoft MVP, Docker Captain, Grafana Champion, APIsec U Ambassador, MTAC)**
 - **Milton Camara Gomes (Microsoft MVP, MTAC)**
 - **Carlos Machel (Microsoft MVP)**
-- **Juliana Maria Lopes (Microsoft MVP)**
-- **Alison Pezzott (Microsoft MVP)**
+- **Mayumi Shingaki (Microsoft MVP)**
+- **Eduardo Rezende**
 
 Tecnologias e tópicos abordados: **Inteligência Artificial, MCP, LLMs, Agents, Prompt Engineering, Microsoft Foundry, .NET, C#, ASP.NET Core, Microsoft Agent Framework, GitHub Copilot, Claude, Docker, Containers, Analytics, Microsoft Fabric, Databricks, Apache Spark, Power BI, DAX, SQL Server, Azure SQL, PostgreSQL...**
+
+
+
+xxxxxxxxxxxxxxxxx
+
+*Ninguém hackeou o sistema... Só subiram um documento... Prompt Injection, RAG, fraudes por documento e muito mais! - Carlos Machel (Microsoft MVP)
+* Descomplicando o uso de múltiplas IAs com Dapr e AI Gateways - Renato Groffe (Microsoft MVP, Docker Captain, Grafana Champion, APISec U Ambassador, MTAC)
+* Agente de IA não é mágica... É um loop, e saiba tudo que você precisa colocar em volta dele! - Milton Camara Gomes (Microsoft MVP)
+*  - Mayumi Shingaki (Microsoft MVP), Eduardo Rezende, Carlos Machel, Milton Camara Gomes
 
 ---
 
