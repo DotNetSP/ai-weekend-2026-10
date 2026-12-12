@@ -21,11 +21,18 @@ Palestrante: **Carlos Machel (Microsoft MVP)**
 
 Tecnologias e tópicos abordados: **Inteligência Artificial, MCP, LLMs, Agents, Prompt Engineering, Microsoft Foundry, .NET, C#, Microsoft Agent Framework, RAG, Cybersecurity...**
 
-_# Produtividade com Open Source ao implementar e gerenciar Bancos de Dados!_
+
+
+
+
+_# Descomplicando o uso de múltiplas IAs com Dapr e AI Gateways_
 
 Palestrante: **Renato Groffe (Microsoft MVP, Docker Captain, Grafana Champion, APIsec U Ambassador MTAC)**
 
 Tecnologias e tópicos abordados: **.NET, C#, ASP.NET Core, Node.js, OpenTelemetry, Grafana, Tempo, Prometheus, Loki, Alloy, Docker, Docker Compose, Linux, k6, Testcontainers, MCP, GitHub Copilot, PostgreSQL, MySQL, MongoDB, Azure Functions, Azure DevOps, Azure Pipelines, Inteligência Artificial, LLMs, Logs, Métricas, Traces, Containers, Testes de Carga, Microservices, Aplicações Distribuídas, DevOps...**
+
+
+
 
 _# Agente de IA não é mágica... É um loop, e saiba tudo que você precisa colocar em volta dele!_
 
@@ -48,8 +55,7 @@ Tecnologias e tópicos abordados: **Inteligência Artificial, Engenharia de Soft
 
 xxxxxxxxxxxxxxxxx
 
-* - Carlos Machel (Microsoft MVP)
-* Descomplicando o uso de múltiplas IAs com Dapr e AI Gateways - Renato Groffe (Microsoft MVP, Docker Captain, Grafana Champion, APISec U Ambassador, MTAC)
+*  - Renato Groffe (Microsoft MVP, Docker Captain, Grafana Champion, APISec U Ambassador, MTAC)
 
 ---
 
