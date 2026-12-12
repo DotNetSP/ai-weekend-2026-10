@@ -51,12 +51,6 @@ Participantes:
 
 Tecnologias e tópicos abordados: **Inteligência Artificial, Engenharia de Software, Arquitetura de Software, GitHub Copilot, Claude, DevOps, Cloud Computing, Infra como Código, .NET, C#, ASP.NET Core, Java, Node.js, Python...**
 
-
-
-xxxxxxxxxxxxxxxxx
-
-*  - Renato Groffe (Microsoft MVP, Docker Captain, Grafana Champion, APISec U Ambassador, MTAC)
-
 ---
 
 Acesse este [**link**](/img/) para visualizar todas as fotos das apresentações.
