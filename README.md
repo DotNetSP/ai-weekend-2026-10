@@ -29,7 +29,7 @@ _# Descomplicando o uso de múltiplas IAs com Dapr e AI Gateways_
 
 Palestrante: **Renato Groffe (Microsoft MVP, Docker Captain, Grafana Champion, APIsec U Ambassador MTAC)**
 
-Tecnologias e tópicos abordados: **.NET, C#, ASP.NET Core, Node.js, OpenTelemetry, Grafana, Tempo, Prometheus, Loki, Alloy, Docker, Docker Compose, Linux, k6, Testcontainers, MCP, GitHub Copilot, PostgreSQL, MySQL, MongoDB, Azure Functions, Azure DevOps, Azure Pipelines, Inteligência Artificial, LLMs, Logs, Métricas, Traces, Containers, Testes de Carga, Microservices, Aplicações Distribuídas, DevOps...**
+Tecnologias e tópicos abordados: **Dapr, Microservices, Cloud Native, CNCF xxxxxxxxxxx .NET, C#, ASP.NET Core, Node.js, OpenTelemetry, Grafana, Tempo, Prometheus, Loki, Alloy, Docker, Docker Compose, Linux, k6, Testcontainers, MCP, GitHub Copilot, PostgreSQL, MySQL, MongoDB, Azure Functions, Azure DevOps, Azure Pipelines, Inteligência Artificial, LLMs, Logs, Métricas, Traces, Containers, Testes de Carga, Microservices, Aplicações Distribuídas, DevOps...**
 
 
 
