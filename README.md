@@ -57,3 +57,7 @@ Local: **Escola SENAI Suíço-Brasileira Paulo Ernesto Tolle - Rua Bento Branco 
 ---
 
 ![Banner do evento](img/ai-wknd-2026-sp-2ed.png)
+
+![Abertura 1](img/abertura-04.jpeg)
+
+![Abertura 2](img/abertura-06.jpeg)
