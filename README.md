@@ -86,11 +86,11 @@ Local: **Escola SENAI Suíço-Brasileira Paulo Ernesto Tolle - Rua Bento Branco 
 
 ![Milton 4](img/milton-18.jpeg)
 
+![Painel 1](img/painel-04.jpeg)
 
+![Painel 2](img/painel-09.jpeg)
 
-
-
-
+![Painel 3](img/painel-03.jpeg)
 
 ![Encerramento 1](img/encerramento-03.jpeg)
 
